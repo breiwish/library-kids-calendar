@@ -1,0 +1,283 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Library Kids Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Library Kids Events
+X-WR-TIMEZONE:America/Los_Angeles
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:STANDARD
+DTSTART:20251102T020000
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20260308T020000
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:lib-kids-001@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260422T103000
+DTEND;TZID=America/Los_Angeles:20260422T110000
+SUMMARY:Baby & Me Storytime (Northside)
+LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara\, CA 950
+ 54
+DESCRIPTION:Ages 0-1.5 yrs. Tickets required at desk 30 min before. Limited
+  capacity. Second session at 11:00 AM.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-002@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260422T110000
+DTEND;TZID=America/Los_Angeles:20260422T113000
+SUMMARY:Baby & Me Storytime Session 2 (Northside)
+LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara\, CA 950
+ 54
+DESCRIPTION:Ages 0-1.5 yrs. Second session. Tickets required.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-003@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260422T111500
+DTEND;TZID=America/Los_Angeles:20260422T120000
+SUMMARY:Toddler Playdate (Northside)
+LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara\, CA 950
+ 54
+DESCRIPTION:Toddlers. Drop-in open play after storytime. No registration.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-004@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260422T103000
+DTEND;TZID=America/Los_Angeles:20260422T113000
+SUMMARY:Outdoor Family Storytime (Central)
+LOCATION:Central Park Library\, 2635 Homestead Rd\, Santa Clara\, CA 95051
+DESCRIPTION:All ages. Stories\, songs\, rhymes\, movement outdoors plus sta
+ y-and-play. No registration.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-005@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260423T103000
+DTEND;TZID=America/Los_Angeles:20260423T110000
+SUMMARY:Baby Storytime (Cupertino)
+LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino\, CA 95014
+DESCRIPTION:Ages 0-1. Stories\, songs\, fingerplays for early literacy.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-006@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260424T103000
+DTEND;TZID=America/Los_Angeles:20260424T113000
+SUMMARY:Outdoor Family Storytime (Central)
+LOCATION:Central Park Library\, 2635 Homestead Rd\, Santa Clara\, CA 95051
+DESCRIPTION:All ages. Weekly outdoor storytime plus free play. No registrat
+ ion.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-007@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260424T103000
+DTEND;TZID=America/Los_Angeles:20260424T111500
+SUMMARY:Family Storytime (Northside)
+LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara\, CA 950
+ 54
+DESCRIPTION:All ages. Tickets required at desk 30 min before. Limited capac
+ ity.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-008@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260424T103000
+DTEND;TZID=America/Los_Angeles:20260424T110000
+SUMMARY:Baby & Me Storytime (Central)
+LOCATION:Central Park Library\, 2635 Homestead Rd\, Santa Clara\, CA 95051
+DESCRIPTION:Babies and caregivers. Infant-focused songs and stories. No reg
+ istration.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-009@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260426T110000
+DTEND;TZID=America/Los_Angeles:20260426T120000
+SUMMARY:Baby Wearing Dance (Cupertino)
+LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino\, CA 95014
+DESCRIPTION:Pre-walking babies and caregivers. Bring your own carrier.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-010@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260428T103000
+DTEND;TZID=America/Los_Angeles:20260428T110000
+SUMMARY:Toddler Storytime (Cupertino)
+LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino\, CA 95014
+DESCRIPTION:Ages 1-2. Movement\, singing\, action stories.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-011@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260429T103000
+DTEND;TZID=America/Los_Angeles:20260429T110000
+SUMMARY:Baby & Me Storytime (Northside)
+LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara\, CA 950
+ 54
+DESCRIPTION:Ages 0-1.5 yrs. Tickets required. Second session 11:00 AM.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-012@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260429T110000
+DTEND;TZID=America/Los_Angeles:20260429T113000
+SUMMARY:Baby & Me Storytime Session 2 (Northside)
+LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara\, CA 950
+ 54
+DESCRIPTION:Ages 0-1.5 yrs. Second session. Tickets required.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-013@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260429T111500
+DTEND;TZID=America/Los_Angeles:20260429T120000
+SUMMARY:Toddler Playdate (Northside)
+LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara\, CA 950
+ 54
+DESCRIPTION:Toddlers. Drop-in play after storytime. No registration.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-014@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260429T103000
+DTEND;TZID=America/Los_Angeles:20260429T113000
+SUMMARY:Outdoor Family Storytime (Central)
+LOCATION:Central Park Library\, 2635 Homestead Rd\, Santa Clara\, CA 95051
+DESCRIPTION:All ages. Outdoor storytime plus play. No registration.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-015@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260429T190000
+DTEND;TZID=America/Los_Angeles:20260429T193000
+SUMMARY:Bedtime Storytime (Cupertino)
+LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino\, CA 95014
+DESCRIPTION:All ages. Evening family storytime with stories\, songs\, rhyme
+ s\, dances.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-016@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260430T103000
+DTEND;TZID=America/Los_Angeles:20260430T110000
+SUMMARY:Baby Storytime (Cupertino)
+LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino\, CA 95014
+DESCRIPTION:Ages 0-1. Weekly baby storytime.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-017@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260501T103000
+DTEND;TZID=America/Los_Angeles:20260501T113000
+SUMMARY:Outdoor Family Storytime (Central)
+LOCATION:Central Park Library\, 2635 Homestead Rd\, Santa Clara\, CA 95051
+DESCRIPTION:All ages. Weekly recurring. No registration.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-018@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260501T103000
+DTEND;TZID=America/Los_Angeles:20260501T111500
+SUMMARY:Family Storytime (Northside)
+LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara\, CA 950
+ 54
+DESCRIPTION:All ages. Weekly recurring. Tickets required.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-019@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260501T103000
+DTEND;TZID=America/Los_Angeles:20260501T110000
+SUMMARY:Baby & Me Storytime (Central)
+LOCATION:Central Park Library\, 2635 Homestead Rd\, Santa Clara\, CA 95051
+DESCRIPTION:Babies and caregivers. Weekly recurring. No registration.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-020@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260506T103000
+DTEND;TZID=America/Los_Angeles:20260506T110000
+SUMMARY:Baby & Me Storytime (Northside)
+LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara\, CA 950
+ 54
+DESCRIPTION:Ages 0-1.5 yrs. Recurring weekly. Tickets required.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-021@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260506T111500
+DTEND;TZID=America/Los_Angeles:20260506T120000
+SUMMARY:Toddler Playdate (Northside)
+LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara\, CA 950
+ 54
+DESCRIPTION:Toddlers. Drop-in play. No registration.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-022@playground.local
+DTSTAMP:20260422T053000Z
+DTSTART;TZID=America/Los_Angeles:20260506T103000
+DTEND;TZID=America/Los_Angeles:20260506T113000
+SUMMARY:Outdoor Family Storytime (Central)
+LOCATION:Central Park Library\, 2635 Homestead Rd\, Santa Clara\, CA 95051
+DESCRIPTION:All ages. Recurring weekly. No registration.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
